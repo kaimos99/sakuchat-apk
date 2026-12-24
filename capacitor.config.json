@@ -1,0 +1,13 @@
+{
+  "appId": "id.sakuchat.app",
+  "appName": "SakuChat",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "allowMixedContent": false,
+    "captureInput": true,
+    "backgroundColor": "#f6f8f7"
+  }
+}

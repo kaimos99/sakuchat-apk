@@ -1,0 +1,16 @@
+{
+  "name": "sakuchat-android",
+  "version": "1.0.0",
+  "description": "SakuChat \u2014 Catatan Keuangan Pintar & Konsultan Finansial (Android)",
+  "scripts": {
+    "sync": "cap sync android",
+    "open": "cap open android"
+  },
+  "dependencies": {
+    "@capacitor/core": "^6.1.2",
+    "@capacitor/android": "^6.1.2"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.1.2"
+  }
+}
